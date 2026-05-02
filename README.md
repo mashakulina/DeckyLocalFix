@@ -115,6 +115,12 @@ bash <(curl -s https://raw.githubusercontent.com/mashakulina/DeckyLocalFix/main/
 ```
 
 # Screenshots/Скриншоты
+## Ru
 ![screenshot](https://i.ibb.co/mCf7TZBS/20260502-174821.png)
 ![screenshot](https://i.ibb.co/KzLgWvMf/20260502-174841.png)
 ![screenshot](https://i.ibb.co/TqT7hgWS/20260502-174854.png)
+
+## En
+![screenshot](https://i.ibb.co/5h6XYkVf/20260502-175929.png)
+![screenshot](https://i.ibb.co/Kj0b0yVS/20260502-175955.png)
+![screenshot](https://i.ibb.co/vSgsgYf/20260502-180012.png)
