@@ -1,10 +1,9 @@
 # Decky LocalFix
 
+## Русский
 Плагин для [Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader) на Steam Deck: задаёт системную локаль для **Game Mode** через drop-in в `/etc/environment.d`, чтобы игры, которые уже поддерживают ваш язык, могли стартовать с нужными `LANG` / `LC_*` без ручных параметров запуска.
 
 ---
-
-## Русский
 
 > [!CAUTION]
 > **Этот плагин не «добавляет» язык в игру.** Если у игры **нет** официальной поддержки выбранного языка, локализация не появится.
@@ -60,8 +59,9 @@ bash <(curl -s https://raw.githubusercontent.com/mashakulina/DeckyLocalFix/main/
 ---
 
 ## English
-
 A plugin for [Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader) on Steam Deck: it sets the system locale for **Game Mode** via a drop-in under `/etc/environment.d`, so games that already support your language can start with the right `LANG` / `LC_*` values without manual launch options.
+
+---
 
 > [!CAUTION]
 > **This plugin does not add a language to a game.** If the game **does not** officially support the language you pick, nothing will be “localized” by magic.
