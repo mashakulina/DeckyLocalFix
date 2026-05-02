@@ -37,10 +37,10 @@
 
 ### Установка
 
-1. Перейти на рабочий стол
-2. Открыть `Konsole` на рабочем столе
-3. Скопировать команду ниже
-4. Вставить её в `Konsole` через кнопку `Вставить`
+1. Перейти на рабочий стол.
+2. Открыть `Konsole` на рабочем столе.
+3. Скопировать команду ниже.
+4. Вставить её в `Konsole` через кнопку `Вставить`.
 
 ```bash
 bash <(curl -s https://raw.githubusercontent.com/mashakulina/DeckyLocalFix/main/InstallPlugin.sh)
@@ -48,10 +48,10 @@ bash <(curl -s https://raw.githubusercontent.com/mashakulina/DeckyLocalFix/main/
 
 ### Удаление
 
-1. Перейти на рабочий стол
-2. Открыть `Konsole` на рабочем столе
-3. Скопировать команду ниже
-4. Вставить её в `Konsole` через кнопку `Вставить`
+1. Перейти на рабочий стол.
+2. Открыть `Konsole` на рабочем столе.
+3. Скопировать команду ниже.
+4. Вставить её в `Konsole` через кнопку `Вставить`.
 
 ```bash
 bash <(curl -s https://raw.githubusercontent.com/mashakulina/DeckyLocalFix/main/UninstallPlugin.sh)
