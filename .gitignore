@@ -1,0 +1,5 @@
+node_modules/
+.pnpm-store/
+# Бандл нужен в репозитории: zipball релиза = исходники тега, InstallPlugin.sh ждёт dist/index.js.
+dist/*.map
+git-add-commit-loop.sh

@@ -1,0 +1,12 @@
+{
+  "name": "Decky LocalFix",
+  "author": "Locale Fix",
+  "version": "1.0.1",
+  "api_version": 1,
+  "flags": ["root"],
+  "publish": {
+    "tags": ["utility", "locale", "i18n", "root", "steam-deck"],
+    "description": "Sets system locale for Game Mode via /etc/environment.d (same idea as LocaleFix). Reboot required after apply or reset.",
+    "image": ""
+  }
+}
